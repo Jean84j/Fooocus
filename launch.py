@@ -114,9 +114,6 @@ if config.temp_path_cleanup_on_launch:
 # CUSTOM_MODEL_NAME = "ilustmix_v111.safetensors"
 # CUSTOM_MODEL_GDRIVE_ID = "1gh5x1P6FQtQDY_kIjYEKoiLa8MzPoeFi"
 
-CUSTOM_MODEL_NAME = "SDXL_AlmaPhoto.safetensors"
-CUSTOM_MODEL_GDRIVE_ID = "1yOdRpjlWu22Jnhp6ZV8Xs8AQ55m5tNOV"
-
 # Путь к файлу
 CUSTOM_MODEL_PATH = os.path.join("./models/checkpoints", CUSTOM_MODEL_NAME)
 # ======= 1. ЗАГРУЗКА КАСТОМНЫХ МОДЕЛЕЙ (ПЕРЕНЕСЕНО НАВЕРХ) =======
